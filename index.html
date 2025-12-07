@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quran Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="light">
+
+  <header>
+    <h1 id="mainTitle">📖 Quran Reading Website</h1>
+
+    <div class="settings">
+
+      <label>Theme:</label>
+      <select id="themeSelect">
+        <option value="light" selected>Light Mode</option>
+        <option value="dark">Dark Mode</option>
+      </select>
+
+      <label>Text Size:</label>
+      <select id="textSizeSelect">
+        <option value="18px">Small</option>
+        <option value="22px" selected>Medium</option>
+        <option value="26px">Large</option>
+        <option value="30px">XL</option>
+      </select>
+
+      <label>Reciter:</label>
+      <select id="reciterSelect">
+        <option value="ar.alafasy">Mishary Al Afasy</option>
+        <option value="ar.abdulbasitmurattal">Abdul Basit</option>
+        <option value="ar.minshawi">Minshawi</option>
+        <option value="ar.sudais">Sudais</option>
+        <option value="ar.husary">Husary</option>
+      </select>
+
+      <label>Translation:</label>
+      <select id="translationSelect">
+        <option value="en.asad">English (Asad)</option>
+        <option value="en.yusufali">English (Yusuf Ali)</option>
+        <option value="ur.jalandhry">Urdu</option>
+        <option value="fr.hamidullah">French</option>
+      </select>
+
+      <label>Tafsir:</label>
+      <select id="tafsirSelect">
+        <option value="ar.jalalayn">Jalalayn (Arabic)</option>
+        <option value="en.ibn-kathir">Ibn Kathir (English)</option>
+      </select>
+
+      <label>Auto-play:</label>
+      <input type="checkbox" id="autoplayToggle">
+
+    </div>
+  </header>
+
+  <div class="searchBox">
+    <input type="text" id="searchInput" placeholder="Search Surah or Ayah...">
+    <div id="searchResults"></div>
+  </div>
+
+  <button id="viewBookmarksBtn">⭐ View Bookmarks</button>
+  <div id="bookmarkList"></div>
+
+  <select id="surahSelect"></select>
+
+  <div id="ayahContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

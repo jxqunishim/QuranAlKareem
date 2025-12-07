@@ -1,0 +1,134 @@
+/* BASIC BODY STYLE */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#mainTitle {
+  margin-bottom: 15px;
+  transition: color 0.3s;
+}
+
+.settings label {
+  margin-left: 10px;
+  margin-right: 5px;
+}
+
+/* SELECTS */
+select, input {
+  padding: 6px 8px;
+  margin: 5px;
+}
+
+/* SEARCH BOX */
+.searchBox {
+  width: 80%;
+  margin: 0 auto 20px auto;
+  position: relative;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+}
+
+#searchResults {
+  position: absolute;
+  width: 100%;
+  background: var(--box-bg);
+  border-radius: 5px;
+  margin-top: 5px;
+  display: none;
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.search-item {
+  padding: 10px;
+  border-bottom: 1px solid #8882;
+  cursor: pointer;
+}
+
+.search-item:hover {
+  background: #ccc3;
+}
+
+/* AYAH CONTAINER */
+#ayahContainer {
+  margin-top: 30px;
+  padding: 20px;
+  width: 85%;
+  margin-left: auto;
+  margin-right: auto;
+  background: var(--box-bg);
+  color: var(--text);
+  border-radius: 10px;
+  font-size: var(--text-size);
+  direction: rtl;
+  line-height: 2.2;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* AUDIO BUTTON */
+.audio-btn {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* BOOKMARK SECTION */
+#bookmarkList {
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+  background: var(--box-bg);
+  color: var(--text);
+  border-radius: 8px;
+  display: none;
+}
+
+.bookmark-item {
+  padding: 10px;
+  border-bottom: 1px solid #8884;
+  cursor: pointer;
+}
+
+.bookmark-item:hover {
+  background: #ccc3;
+}
+
+/* LIGHT THEME */
+body[data-theme="light"] {
+  --bg: #f6f4ec;
+  --text: #333;
+  --box-bg: white;
+  --text-size: 22px;
+  background: var(--bg);
+}
+
+/* DARK THEME */
+body[data-theme="dark"] {
+  --bg: #0d0d0d;
+  --text: #f4f4f4;
+  --box-bg: #1b1b1b;
+  --text-size: 22px;
+  background: var(--bg);
+}
+
+/* FIX DARK MODE LABELS */
+body[data-theme="dark"] label {
+  color: #fff;
+}
+
+body[data-theme="light"] label {
+  color: #000;
+}
